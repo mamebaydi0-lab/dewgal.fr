@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dewgal.fr - Site de rencontre - Trouvez l'amour</title>
+    <meta name="description" content="dewgal.fr - La plateforme de rencontre pour tous. Connectez-vous avec des personnes près de chez vous et trouvez l'amour.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:emoji;base64,❤️">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="logo" onclick="navigate('index'); return false;">
+            dew<span>gal</span>.fr
+        </a>
+        <ul class="nav-links">
+            <li><a href="#" class="nav-link" data-page="index" onclick="navigate('index'); return false;">Accueil</a></li>
+            <li><a href="#" class="nav-link" data-page="decouvrir" onclick="navigate('decouvrir'); return false;">Découvrir</a></li>
+            <li><a href="#" class="nav-link" data-page="messages" onclick="navigate('messages'); return false;">Messages</a></li>
+            <li><a href="#" class="nav-link" data-page="moncompte" onclick="navigate('moncompte'); return false;">Mon Compte</a></li>
+        </ul>
+        <div class="nav-auth">
+            <a href="#" class="btn btn-outline" onclick="navigate('connexion'); return false;">Connexion</a>
+            <a href="#" class="btn btn-primary" onclick="navigate('inscription'); return false;">Inscription</a>
+        </div>
+    </nav>
+
+    <!-- Container pour les alertes -->
+    <div id="alert-container" style="position: fixed; top: 80px; right: 20px; z-index: 2000;"></div>
+
+    <!-- PAGE: ACCUEIL -->
+    <section id="index" class="page">
+        <div class="hero">
+            <div class="hero-content fade-in">
+                <h1>Trouvez l'<span>amour</span> de votre vie sur <span>dewgal.fr</span></h1>
+                <p>Rejoignez des milliers de célibataires qui ont trouvé leur âme sœur sur dewgal.fr. Simple, rapide et gratuit pour commencer !</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary btn-large" onclick="navigate('inscription'); return false;">
+                        Créer un compte gratuit
+                    </a>
+                    <a href="#" class="btn btn-outline btn-large" onclick="navigate('decouvrir'); return false;">
+                        Découvrir
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">50K+</div>
+                        <div class="stat-label">Membres</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10K+</div>
+                        <div class="stat-label">Rencontres</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">4.8</div>
+                        <div class="stat-label">Note</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fonctionnalités -->
+        <section class="features">
+            <h2 class="text-center">Pourquoi choisir dewgal.fr ?</h2>
+            <div class="features-grid">
+                <div class="feature-card fade-in fade-in-delay-1">
+                    <div class="feature-icon">🔍</div>
+                    <h3> Recherche Avancée</h3>
+                    <p>Trouvez des personnes qui vous ressemblent grâce à nos filtres précis par âge, localisation et intérêts.</p>
+                </div>
+                <div class="feature-card fade-in fade-in-delay-2">
+                    <div class="feature-icon">💬</div>
+                    <h3>Messagerie Instantanée</h3>
+                    <p>Discutez en temps réel avec vos matchs. Notre chat est rapide, simple et toujours disponible.</p>
+                </div>
+                <div class="feature-card fade-in fade-in-delay-3">
+                    <div class="feature-icon">❤️</div>
+                    <h3> Système de Match</h3>
+                    <p>Likez les profils qui vous plaisent. Quand c'est mutuel, c'est un match ! Commencez à discuter.</p>
+                </div>
+                <div class="feature-card fade-in fade-in-delay-4">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Sécurité Garantie</h3>
+                    <p>Votre privacy est notre priorité. Modération active et protection de vos données personnelles.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Final -->
+        <section class="hero" style="min-height: 50vh; background: linear-gradient(135deg, #f8bbd0 0%, #f48fb1 100%);">
+            <div class="hero-content">
+                <h2>Prêt à trouver l'amour ?</h2>
+                <p class="mt-1">Rejoignez dewgal.fr gratuitement aujourd'hui et commencez votre aventure.</p>
+                <a href="#" class="btn btn-primary btn-large mt-2" onclick="navigate('inscription'); return false;">
+                    Je m'inscris gratuitement
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">dewgal.fr</div>
+                <div class="footer-links">
+                    <a href="#">À propos</a>
+                    <a href="#">Confidentialité</a>
+                    <a href="#">Conditions</a>
+                    <a href="#">Aide</a>
+                    <a href="#">Contact</a>
+                </div>
+                <p class="footer-copyright">© 2024 dewgal.fr - Tous droits réservés</p>
+            </div>
+        </footer>
+    </section>
+
+    <!-- PAGE: INSCRIPTION -->
+    <section id="inscription" class="page hidden">
+        <div class="form-container">
+            <h1>Créer un compte</h1>
+            <p class="form-subtitle">Rejoignez dewgal.fr et trouvez l'amour</p>
+            
+            <form id="register-form">
+                <div class="form-group">
+                    <label for="register-name">Votre pseudo *</label>
+                    <input type="text" id="register-name" placeholder="Entrez votre pseudo" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="register-email">Email *</label>
+                    <input type="email" id="register-email" placeholder="votre@email.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="register-password">Mot de passe *</label>
+                    <input type="password" id="register-password" placeholder="••••••••" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="register-age">Âge *</label>
+                    <input type="number" id="register-age" placeholder="Votre âge" min="18" max="99" required>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                    Créer mon compte
+                </button>
+            </form>
+            
+            <div class="form-footer">
+                <p>Déjà inscrit ? <a href="#" onclick="navigate('connexion'); return false;">Se connecter</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE: CONNEXION -->
+    <section id="connexion" class="page hidden">
+        <div class="form-container">
+            <h1>Connexion</h1>
+            <p class="form-subtitle">Connectez-vous à votre compte dewgal.fr</p>
+            
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email" placeholder="votre@email.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="login-password">Mot de passe</label>
+                    <input type="password" id="login-password" placeholder="••••••••" required>
+                </div>
+                
+                <div class="remember-forgot">
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember">
+                        <label for="remember">Se souvenir</label>
+                    </div>
+                    <a href="#" class="forgot-password">Mot de passe oublié ?</a>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                    Se connecter
+                </button>
+            </form>
+            
+            <div class="form-footer">
+                <p>Pas encore de compte ? <a href="#" onclick="navigate('inscription'); return false;">S'inscrire</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE: DÉCOUVRIR -->
+    <section id="decouvrir" class="page hidden">
+        <div class="discover-section">
+            <div class="discover-header">
+                <h1>Découvrez de nouvelles personnes</h1>
+                <p>Swipez pour trouver votre âme sœur</p>
+            </div>
+            <div class="profiles-grid" id="profiles-container">
+                <!-- Les profils seront chargés ici par JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE: MESSAGES -->
+    <section id="messages" class="page hidden">
+        <div class="messages-container">
+            <div class="conversations-list">
+                <div class="conversations-header">
+                    <h2>Messages</h2>
+                </div>
+                <div id="conversations-list">
+                    <!-- Les conversations seront chargées ici -->
+                </div>
+            </div>
+            <div class="chat-area">
+                <div id="chat-header" class="chat-header">
+                    <div class="conversation-avatar">💬</div>
+                    <div>
+                        <strong>Sélectionnez une conversation</strong>
+                    </div>
+                </div>
+                <div id="chat-messages" class="chat-messages">
+                    <div class="no-chat-selected">
+                        <p>Sélectionnez une conversation pour commencer à discuter</p>
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="message-input" class="chat-input" placeholder="Tapez votre message...">
+                    <button class="btn btn-primary" onclick="sendMessage()">Envoyer</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE: MON COMPTE -->
+    <section id="moncompte" class="page hidden">
+        <div class="dashboard">
+            <div class="dashboard-header">
+                <h1>Mon Compte</h1>
+                <p>Gérez votre profil et vos paramètres</p>
+            </div>
+            
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <h3>👤 Mon Profil</h3>
+                    <div style="text-align: center; padding: 1rem;">
+                        <div id="user-photo" style="font-size: 4rem;">😊</div>
+                        <h2 id="user-name" class="mt-1">Nom</h2>
+                        <p id="user-email" style="color: var(--text-light);">email@exemple.com</p>
+                        <button class="btn btn-outline mt-1" onclick="navigate('profil'); return false;">
+                            Modifier mon profil
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="dashboard-card">
+                    <h3>📊 Mes Statistiques</h3>
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <div class="number" id="stats-likes">0</div>
+                            <div class="label">Likes reçus</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="number" id="stats-messages">0</div>
+                            <div class="label">Messages</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="number" id="stats-matches">0</div>
+                            <div class="label">Matches</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="number">0</div>
+                            <div class="label">Visites</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dashboard-card">
+                    <h3>⚙️ Paramètres</h3>
+                    <div style="display: flex; flex-direction: column; gap: 1rem;">
+                        <button class="btn btn-outline" style="text-align: left;">🔔 Notifications</button>
+                        <button class="btn btn-outline" style="text-align: left;">🔒 Confidentialité</button>
+                        <button class="btn btn-outline" style="text-align: left;">❓ Aide & Support</button>
+                        <button class="btn btn-danger" onclick="logout()">🚪 Se déconnecter</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE: ÉDITION DE PROFIL -->
+    <section id="profil" class="page hidden">
+        <div class="profile-edit">
+            <h1>Modifier mon profil</h1>
+            
+            <div class="profile-photo-section">
+                <div id="profile-preview" class="profile-photo-preview">😊</div>
+                <div class="photo-actions">
+                    <button class="btn btn-outline" onclick="updateProfilePhoto('😎')">😎</button>
+                    <button class="btn btn-outline" onclick="updateProfilePhoto('😊')">😊</button>
+                    <button class="btn btn-outline" onclick="updateProfilePhoto('🥰')">🥰</button>
+                    <button class="btn btn-outline" onclick="updateProfilePhoto('🤩')">🤩</button>
+                    <button class="btn btn-outline" onclick="updateProfilePhoto('😄')">😄</button>
+                    <button class="btn btn-outline" onclick="updateProfilePhoto('😉')">😉</button>
+                </div>
+            </div>
+            
+            <form id="profile-form">
+                <div class="form-group">
+                    <label for="edit-name">Pseudo *</label>
+                    <input type="text" id="edit-name" placeholder="Votre pseudo" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="edit-age">Âge *</label>
+                    <input type="number" id="edit-age" placeholder="Votre âge" min="18" max="99" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="edit-location">Localisation</label>
+                    <input type="text" id="edit-location" placeholder="Ville, Pays">
+                </div>
+                
+                <div class="form-group">
+                    <label for="edit-bio">Bio / Description</label>
+                    <textarea id="edit-bio" placeholder="Parlez-nous de vous..."></textarea>
+                </div>
+                
+                <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+                    <button type="submit" class="btn btn-primary">Enregistrer</button>
+                    <button type="button" class="btn btn-outline" onclick="navigate('moncompte'); return false;">Annuler</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
+
